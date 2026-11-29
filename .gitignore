@@ -1,0 +1,26 @@
+# This folder holds other projects too: ignore everything,
+# then allow only the site files and the two USACO projects.
+/*
+!/.gitignore
+!/index.md
+!/_config.yml
+!/USACO/
+!/USACOguide/
+
+# Inside the projects, publish only writeups (.md files), not code.
+/USACO/**
+/USACOguide/**
+!/USACO/**/
+!/USACOguide/**/
+!/USACO/**/*.md
+!/USACOguide/**/*.md
+/USACO/README.md
+/USACOguide/README.md
+/USACOguide/src/ICPC/
+
+# Unpublished contests: delete a contest's line to publish its writeups.
+/USACO/src/2025-01-Jan-Silver/
+/USACO/src/2025-02-Feb-Silver/
+/USACO/src/2025-03-Mar-Silver/
+
+.DS_Store
