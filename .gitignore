@@ -7,16 +7,20 @@
 !/USACO/
 !/USACOguide/
 
-# Inside the projects, publish only writeups (.md files), not code.
+# Inside the projects, publish only writeups (.md files) and their graphs (.svg), not code.
 /USACO/**
 /USACOguide/**
 !/USACO/**/
 !/USACOguide/**/
 !/USACO/**/*.md
 !/USACOguide/**/*.md
+!/USACO/**/*.svg
+!/USACOguide/**/*.svg
 /USACO/README.md
 /USACOguide/README.md
 /USACOguide/src/ICPC/
+# Claude Code context files: local only
+CLAUDE.md
 
 # Unpublished contests: delete a contest's line to publish its writeups.
 /USACO/src/2025-01-Jan-Silver/
