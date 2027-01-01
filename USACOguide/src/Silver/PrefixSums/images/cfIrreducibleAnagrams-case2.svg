@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" width="560" height="290" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Case 2 example: the number of a's never matches at a proper cut</title>
+<rect width="560" height="290" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" fill="#191919" font-size="15" font-weight="600">Case 2: s = abacb, t = bcbaa</text>
+<rect x="398" y="176" width="52" height="64" fill="#eef4fc"/>
+<text x="174" y="81" text-anchor="end" fill="#191919" font-size="17" font-weight="600">s</text>
+<rect x="192" y="52" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="216.0" y="81" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">a</text>
+<rect x="244" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="268.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">b</text>
+<rect x="296" y="52" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="320.0" y="81" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">a</text>
+<rect x="348" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="372.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">c</text>
+<rect x="400" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="424.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">b</text>
+<text x="174" y="139" text-anchor="end" fill="#191919" font-size="17" font-weight="600">t</text>
+<rect x="192" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="216.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">b</text>
+<rect x="244" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="268.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">c</text>
+<rect x="296" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="320.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">b</text>
+<rect x="348" y="110" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="372.0" y="139" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">a</text>
+<rect x="400" y="110" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="424.0" y="139" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">a</text>
+<text x="174" y="199" text-anchor="end" fill="#666666" font-size="13" font-weight="400">count of a in s</text>
+<text x="216.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="268.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="320.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="372.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="424.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="174" y="229" text-anchor="end" fill="#666666" font-size="13" font-weight="400">count of a in t</text>
+<text x="216.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">0</text>
+<text x="268.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">0</text>
+<text x="320.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">0</text>
+<text x="372.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="424.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="20" y="272" text-anchor="start" fill="#666666" font-size="13" font-weight="400">The counts of a only match at the very end, so there is no proper cut.</text>
+</svg>

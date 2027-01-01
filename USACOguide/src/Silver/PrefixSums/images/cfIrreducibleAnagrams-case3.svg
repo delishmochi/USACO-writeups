@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 290" width="560" height="290" role="img" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Case 3 example: at every cut where the b counts match, s has only a's left but t still has a c</title>
+<rect width="560" height="290" fill="#ffffff"/>
+<text x="20" y="30" text-anchor="start" fill="#191919" font-size="15" font-weight="600">Case 3: s = abcbaa, t = bbaaac</text>
+<rect x="346" y="176" width="52" height="64" fill="#eef4fc"/>
+<rect x="398" y="176" width="52" height="64" fill="#eef4fc"/>
+<rect x="450" y="176" width="52" height="64" fill="#eef4fc"/>
+<text x="174" y="81" text-anchor="end" fill="#191919" font-size="17" font-weight="600">s</text>
+<rect x="192" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="216.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<rect x="244" y="52" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="268.0" y="81" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">b</text>
+<rect x="296" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="320.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">c</text>
+<rect x="348" y="52" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="372.0" y="81" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">b</text>
+<rect x="400" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="424.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<rect x="452" y="52" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="476.0" y="81" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<text x="174" y="139" text-anchor="end" fill="#191919" font-size="17" font-weight="600">t</text>
+<rect x="192" y="110" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="216.0" y="139" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">b</text>
+<rect x="244" y="110" width="48" height="44" rx="4" fill="#257de0" stroke="#257de0"/>
+<text x="268.0" y="139" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="600">b</text>
+<rect x="296" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="320.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<rect x="348" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="372.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<rect x="400" y="110" width="48" height="44" rx="4" fill="#ffffff" stroke="#b5b5b5"/>
+<text x="424.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">a</text>
+<rect x="452" y="110" width="48" height="44" rx="4" fill="#f47230" stroke="#f47230"/>
+<text x="476.0" y="139" text-anchor="middle" fill="#191919" font-size="19" font-weight="600">c</text>
+<text x="174" y="199" text-anchor="end" fill="#666666" font-size="13" font-weight="400">count of b in s</text>
+<text x="216.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">0</text>
+<text x="268.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="320.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="372.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="424.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="476.0" y="199" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="174" y="229" text-anchor="end" fill="#666666" font-size="13" font-weight="400">count of b in t</text>
+<text x="216.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">1</text>
+<text x="268.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="320.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="372.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="424.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<text x="476.0" y="229" text-anchor="middle" fill="#191919" font-size="15" font-weight="400">2</text>
+<line x1="398" x2="398" y1="44" y2="246" stroke="#191919" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="450" x2="450" y1="44" y2="246" stroke="#191919" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="20" y="272" text-anchor="start" fill="#666666" font-size="13" font-weight="400">At both dashed cuts, only a’s remain in s, but a c remains in t.</text>
+</svg>

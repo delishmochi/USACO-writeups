@@ -12,14 +12,14 @@ Given `N` integers `a_i` and an integer `M`, choose `x` to minimize the number o
 
 Consider the cost that each `a_i` contributes, as a function of `x`. Its graph is always the same piecewise linear sawtooth, just shifted cyclically by `a_i mod M`.
 
-![Cost of a single a_i as a function of x, for M = 10 and M = 9](usacoJan2025-sawtooth.svg)
+![Cost of a single a_i as a function of x, for M = 10 and M = 9](images/usacoJan2025-sawtooth.svg)
 
 The total cost is the sum of these graphs. Trying every `x` in O(M) is way too slow, but the total is also piecewise linear, so its minimum must occur at a pivot: a point where some sawtooth changes direction. Each `a_i` gives only two or three (mod `M`):
 
 - `a_i`, where the slope changes by +2
 - `a_i + M/2`, where it changes by -2 (`M` even), or `a_i + (M-1)/2` and `a_i + (M+1)/2`, where it changes by -1 each (`M` odd)
 
-![Total cost for the first sample case, with its pivot points marked](usacoJan2025-total.svg)
+![Total cost for the first sample case, with its pivot points marked](images/usacoJan2025-total.svg)
 
 These slope changes are effectively the second derivative. Store them in a `TreeMap` keyed by position, then sweep through the pivots in order, maintaining the current cost and slope, and take the smallest cost. (In fact, unless the total is constant, only pivots with a positive total change need checking, by the same logic as the usual second derivative test.)
 
